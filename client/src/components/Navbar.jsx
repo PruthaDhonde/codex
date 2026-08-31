@@ -42,10 +42,30 @@ function Navbar() {
   // ==================================================
 
   const handleLogout = () => {
-    localStorage.removeItem("codex_user");
-    setUser(null);
-    navigate("/login");
-  };
+  const storedUser = localStorage.getItem("codex_user");
+
+  if (storedUser) {
+    try {
+      const currentUser = JSON.parse(storedUser);
+
+      // Remove this user's contest start time
+      Object.keys(localStorage).forEach((key) => {
+        if (
+          key.startsWith("codex_contest_start_") &&
+          key.endsWith(`_${currentUser.id}`)
+        ) {
+          localStorage.removeItem(key);
+        }
+      });
+    } catch {
+      console.log("Unable to read current user.");
+    }
+  }
+
+  localStorage.removeItem("codex_user");
+  setUser(null);
+  navigate("/login");
+};
 
   // ==================================================
   // ACTIVE NAVIGATION STYLE
