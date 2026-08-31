@@ -1,0 +1,190 @@
+/* =========================================================
+   CODEX ONBOARDING
+   ========================================================= */
+
+.onboarding-page {
+  min-height: 100vh;
+
+  background: var(--bg-main);
+  color: var(--text-main);
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.onboarding-header {
+  height: 80px;
+  padding: 0 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid var(--border-color);
+
+  background: var(--bg-main);
+}
+
+.onboarding-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 28px;
+  font-weight: 600;
+
+  color: var(--text-main);
+}
+
+.logo-symbol {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.skip-button {
+  border: none;
+  background: transparent;
+
+  font-size: 18px;
+  color: var(--text-secondary);
+
+  cursor: pointer;
+
+  transition: color 0.2s ease;
+}
+
+.skip-button:hover {
+  color: var(--accent);
+}
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+.onboarding-content {
+  max-width: 650px;
+  margin: 55px auto 0;
+  padding: 0 24px;
+}
+
+.onboarding-content h1 {
+  text-align: center;
+
+  color: var(--text-main);
+
+  font-size: 36px;
+  font-weight: 600;
+
+  margin-bottom: 55px;
+}
+
+/* =========================================================
+   OPTIONS
+   ========================================================= */
+
+.onboarding-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.onboarding-option {
+  width: 100%;
+  min-height: 82px;
+
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+
+  border: 2px solid var(--border-color);
+  border-radius: 14px;
+
+  background: var(--bg-card);
+
+  color: var(--text-main);
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+
+  text-align: left;
+}
+
+.onboarding-option:hover {
+  border-color: var(--border-accent);
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================================
+   OPTION ICON
+   ========================================================= */
+
+.option-icon {
+  width: 45px;
+  font-size: 25px;
+}
+
+/* =========================================================
+   OPTION TEXT
+   ========================================================= */
+
+.option-text {
+  flex: 1;
+
+  font-size: 18px;
+  font-weight: 500;
+
+  color: var(--text-main);
+}
+
+/* =========================================================
+   RADIO
+   ========================================================= */
+
+.option-radio {
+  width: 20px;
+  height: 20px;
+
+  border-radius: 50%;
+
+  background: var(--bg-secondary);
+
+  border: 1px solid var(--border-color);
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+  .onboarding-header {
+    padding: 0 20px;
+  }
+
+  .onboarding-content {
+    margin-top: 40px;
+  }
+
+  .onboarding-content h1 {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  .onboarding-option {
+    padding: 0 18px;
+  }
+
+  .option-text {
+    font-size: 16px;
+  }
+}

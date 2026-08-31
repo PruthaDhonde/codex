@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+/* =========================================================
+   CODEX THEME SYSTEM
+   ========================================================= */
+
+:root {
+  --bg-main: #020617;
+  --bg-secondary: #0f172a;
+  --bg-card: #0f172a;
+  --bg-card-hover: #162238;
+
+  --border-color: #1e293b;
+  --border-accent: #164e63;
+
+  --text-main: #f8fafc;
+  --text-secondary: #94a3b8;
+
+  --accent: #06b6d4;
+  --accent-hover: #22d3ee;
+
+  --badge-bg: #172554;
+  --badge-text: #60a5fa;
+
+  --input-bg: #020617;
+}
+
+/* =========================================================
+   LIGHT THEME
+   ========================================================= */
+
+html.light {
+  --bg-main: #ffffff;
+  --bg-secondary: #f5f3ff;
+  --bg-card: #faf8ff;
+  --bg-card-hover: #ede9fe;
+
+  --border-color: #e9d5ff;
+  --border-accent: #c4b5fd;
+
+  --text-main: #111827;
+  --text-secondary: #64748b;
+
+  --accent: #8b5cf6;
+  --accent-hover: #7c3aed;
+
+  --badge-bg: #ede9fe;
+  --badge-text: #8b5cf6;
+
+  --input-bg: #ffffff;
+}
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* =========================================================
+   LIGHT MODE — PAGE BACKGROUNDS
+   ========================================================= */
+
+html.light .bg-slate-950,
+html.light [class~="bg-slate-950/95"] {
+  background-color: var(--bg-main) !important;
+}
+
+html.light .bg-slate-900,
+html.light [class~="bg-slate-900/60"],
+html.light [class~="bg-slate-900/70"],
+html.light [class~="bg-slate-900/80"] {
+  background-color: var(--bg-secondary) !important;
+}
+
+html.light .bg-slate-800 {
+  background-color: var(--bg-card) !important;
+}
+
+html.light .bg-slate-700 {
+  background-color: var(--bg-card-hover) !important;
+}
+
+/* =========================================================
+   LIGHT MODE — CYAN BACKGROUNDS
+   ========================================================= */
+
+html.light .bg-cyan-500 {
+  background-color: var(--accent) !important;
+}
+
+html.light .bg-cyan-400 {
+  background-color: var(--accent-hover) !important;
+}
+
+html.light [class~="bg-cyan-500/10"] {
+  background-color: rgba(139, 92, 246, 0.10) !important;
+}
+
+html.light [class~="bg-cyan-500/20"] {
+  background-color: rgba(139, 92, 246, 0.20) !important;
+}
+
+html.light .bg-cyan-950 {
+  background-color: #f5f3ff !important;
+}
+
+/* =========================================================
+   LIGHT MODE — BORDERS
+   ========================================================= */
+
+html.light .border-slate-800,
+html.light .border-slate-700,
+html.light .border-slate-600,
+html.light .border-slate-500 {
+  border-color: var(--border-color) !important;
+}
+
+html.light .border-cyan-500 {
+  border-color: var(--accent) !important;
+}
+
+html.light .border-cyan-900 {
+  border-color: var(--border-accent) !important;
+}
+
+html.light [class~="border-cyan-500/20"] {
+  border-color: rgba(139, 92, 246, 0.20) !important;
+}
+
+html.light [class~="border-cyan-500/30"] {
+  border-color: rgba(139, 92, 246, 0.30) !important;
+}
+
+html.light [class~="border-cyan-500/40"] {
+  border-color: rgba(139, 92, 246, 0.40) !important;
+}
+
+html.light [class~="border-cyan-500/50"] {
+  border-color: rgba(139, 92, 246, 0.50) !important;
+}
+
+html.light .border-cyan-400 {
+  border-color: var(--accent) !important;
+}
+
+/* =========================================================
+   LIGHT MODE — TEXT
+   ========================================================= */
+
+html.light .text-white {
+  color: var(--text-main) !important;
+}
+
+html.light .text-slate-200,
+html.light .text-slate-300 {
+  color: var(--text-main) !important;
+}
+
+html.light .text-slate-400,
+html.light .text-slate-500,
+html.light .text-slate-600 {
+  color: var(--text-secondary) !important;
+}
+
+html.light .text-slate-950 {
+  color: #ffffff !important;
+}
+
+html.light .text-cyan-400,
+html.light .text-cyan-300 {
+  color: var(--accent) !important;
+}
+
+/* =========================================================
+   LIGHT MODE — HOVER
+   ========================================================= */
+
+html.light .hover\:text-cyan-400:hover {
+  color: var(--accent) !important;
+}
+
+html.light .hover\:text-cyan-300:hover {
+  color: var(--accent-hover) !important;
+}
+
+html.light .hover\:bg-cyan-400:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+html.light .hover\:border-cyan-400:hover {
+  border-color: var(--accent) !important;
+}
+
+html.light .focus\:border-cyan-500:focus {
+  border-color: var(--accent) !important;
+}
+
+/* =========================================================
+   LIGHT MODE — COMMON UI ELEMENTS
+   ========================================================= */
+
+html.light input,
+html.light textarea,
+html.light select {
+  background-color: var(--input-bg);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+/* =========================================================
+   SMOOTH THEME TRANSITION
+   ========================================================= */
+
+html.light *,
+html.light *::before,
+html.light *::after {
+  transition-property:
+    background-color,
+    border-color,
+    color,
+    box-shadow;
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
+}
