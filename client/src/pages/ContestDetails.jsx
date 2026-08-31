@@ -75,8 +75,9 @@ const handleStartContest = () => {
   const userId = currentUser?.id;
 
   if (!userId) {
-    alert("Please login before starting the contest.");
-    return;
+    alert('Please login before starting the contest.');
+navigate('/login');
+return;
   }
 
   const storageKey = `codex_contest_start_${id}_${userId}`;
